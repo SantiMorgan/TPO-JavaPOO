@@ -1,0 +1,142 @@
+EVENT:1|Cumpleanos Sofia|15-08-2025 00:00|Palermo|Fiesta de 30
+PART:Lucas|lucas30@gmail.com|28|false|0|
+PART:Maria|maria_s@gmail.com|30|false|0|
+PART:Pablo|pablo88@yahoo.com|37|false|0|
+PART:Carla|carla@hotmail.com|25|false|0|
+PART:Tomas|tomas23@gmail.com|23|false|0|
+PART:Valentina|valen@gmail.com|29|false|0|
+PART:Julian|julian@mail.com|31|false|0|
+PART:Camila|camila@hotmail.com|27|false|0|
+PART:Fernando|fer@gmail.com|35|false|0|
+PART:Alicia|alicia@yahoo.com|26|false|0|
+RECURSO:Salon|Salon Azul
+RECURSO:Catering|Menu parrillada
+RECURSO:DJ|DJ Leo Martinez
+RECURSO:Luces|Pack luces LED
+RECURSO:Torta|Torta tematica
+EVENT:2|Fiesta Fin de Ano|31-12-2025 00:00|Rosario|Despedida del año
+PART:Diego|diego@mail.com|34|false|0|
+PART:Ana|ana@gmail.com|29|false|0|
+PART:Silvia|silvia@yahoo.com|42|false|0|
+PART:Jorge|jorge@hotmail.com|38|false|0|
+RECURSO:Salon|Club Nautico
+RECURSO:Catering|Menu buffet
+RECURSO:Band|Los Rockets
+RECURSO:Luces|Pack basico
+EVENT:3|Partido Benefico|20-02-2026 00:00|Mar del Plata|Futbol a beneficio
+PART:Emanuel|ema@hotmail.com|28|false|0|
+PART:Marcos|marcos@mail.com|32|false|0|
+PART:Nadia|nadia@gmail.com|29|false|0|
+PART:Facundo|facu@yahoo.com|27|false|0|
+PART:Lautaro|lautaro@mail.com|21|false|0|
+PART:Yesica|yesi@gmail.com|26|false|0|
+PART:Gonzalo|gonza@hotmail.com|30|false|0|
+PART:Lucia|lucia@gmail.com|24|false|0|
+PART:Rodrigo|rodrigo@yahoo.com|33|false|0|
+RECURSO:Cancha|Estadio municipal
+RECURSO:Arbitros|Ternas oficiales
+RECURSO:PrimerosAuxilios|Ambulancia y medico
+RECURSO:Merchandising|100 camisetas
+RECURSO:Seguridad|10 guardias
+EVENT:4|Seminario de Tecnologia|09-04-2026 00:00|Cordoba|Charlas y workshops
+PART:Agustin|agus@mail.com|36|false|0|
+PART:Florencia|flor@gmail.com|31|false|0|
+PART:Pedro|pedro@yahoo.com|41|false|0|
+PART:Soledad|sole@hotmail.com|40|false|0|
+PART:Matias|mati@gmail.com|35|false|0|
+RECURSO:Salon|Centro de Convenciones
+RECURSO:Proyector|Pantalla 4K
+RECURSO:Sonido|Equipo Bose
+RECURSO:CoffeeBreak|Servicio premium
+RECURSO:Streaming|Plataforma online
+EVENT:5|Feria del Libro|12-06-2026 00:00|Mendoza|Exposicion y ventas
+PART:Victoria|vic@mail.com|33|false|0|
+PART:Santiago|santi@gmail.com|29|false|0|
+PART:Patricia|patri@yahoo.com|45|false|0|
+PART:Ricardo|ricardo@hotmail.com|48|false|0|
+PART:Luna|luna@gmail.com|27|false|0|
+RECURSO:Pabellon|Predio ferial
+RECURSO:Stands|50 puestos
+RECURSO:Imprenta|Servicios de impresion
+RECURSO:Seguridad|15 guardias
+RECURSO:Publicidad|Campaña radial
+EVENT:6|Maraton Solidario|12-05-2025 00:00|Mar del Plata|Carrera 10K benefica
+PART:Andrea|andrea@gmail.com|29|false|5|Excelente organización
+PART:Gabriel|gabriel@mail.com|33|false|4|Buen circuito
+PART:Ruben|ruben@yahoo.com|38|true|4|Muy buen clima
+PART:Silvina|silvi@hotmail.com|27|true|5|Gran energía
+PART:Oscar|oscar@gmail.com|35|false|0|
+PART:Micaela|mica@gmail.com|24|false|0|
+PART:Nicolas|nico@mail.com|31|true|3|Mejorar hidratación
+PART:Luciana|luciana@yahoo.com|28|true|4|Buena logística
+PART:Fernando|fernando@hotmail.com|30|true|4|Bien señalizado
+PART:Soledad|sole@gmail.com|26|false|0|
+RECURSO:Circuito|Ruta costera balizada
+RECURSO:Hidratacion|10 puestos de agua
+RECURSO:Medallas|Medallas finisher
+RECURSO:Ambulancia|Servicio de emergencias
+RECURSO:Palco|Escenario de premiacion
+EVENT:7|Workshop Fintech|15-02-2025 00:00|Buenos Aires|Capacitacion en pagos digitales
+PART:Lautaro|lautaro@gmail.com|22|true|4|Interesantes charlas
+PART:Romina|romi@mail.com|25|true|5|Muy productivo
+PART:Esteban|esteban@yahoo.com|30|true|4|Buen networking
+PART:Clarisa|clarisa@hotmail.com|28|true|4|Contenido útil
+PART:Ignacio|ignacio@gmail.com|32|false|0|
+PART:Valeria|valeria@mail.com|29|false|0|
+PART:Diego|diego@yahoo.com|35|false|0|
+PART:Yamila|yamila@gmail.com|27|false|0|
+PART:Rodrigo|rodrigo@hotmail.com|24|false|0|
+PART:Agustin|agustin@mail.com|26|false|0|
+RECURSO:Auditorio|Sala 150 personas
+RECURSO:Proyector|Proyector HD
+RECURSO:Wifi|Red dedicada
+RECURSO:CoffeeBreak|Servicio de cafe y snacks
+RECURSO:Material|Kits de bienvenida
+EVENT:8|Encuentro de Jazz|18-09-2024 00:00|Mendoza|Concierto al aire libre
+PART:Brenda|brenda@gmail.com|23|true|5|Música excelente
+PART:Julio|julio@mail.com|34|true|4|Gran sonido
+PART:Cecilia|ceci@yahoo.com|29|true|5|Ambiente agradable
+PART:Mariano|mariano@hotmail.com|31|true|4|Muy disfrutable
+PART:Fiorella|fiorella@gmail.com|26|false|0|
+PART:Leandro|leandro@mail.com|28|false|0|
+PART:Patricia|patricia@yahoo.com|37|true|3|Más sillas por favor
+PART:Facundo|facu@hotmail.com|24|false|0|
+PART:Milagros|mila@gmail.com|25|false|0|
+PART:Dante|dante@mail.com|30|false|0|
+RECURSO:Escenario|Escenario semicircular
+RECURSO:Sonido|Sistema 8 kW
+RECURSO:Iluminacion|Luces decorativas
+RECURSO:Sillas|200 sillas plegables
+RECURSO:FoodTruck|Gastronomia regional
+EVENT:9|Feria del Libro Regional|10-03-2025 00:00|Neuquen|Exposicion cultural y presentaciones de autores
+PART:Gisela|gise@gmail.com|27|true|4|Gran variedad
+PART:Alejandro|ale@mail.com|36|true|4|Buena organización
+PART:Carolina|caro@yahoo.com|31|true|5|Excelente evento
+PART:Martin|martin@hotmail.com|29|true|5|Muy interesante
+PART:Florencia|flor@gmail.com|24|false|0|
+PART:Sebastian|seba@mail.com|33|false|0|
+PART:Eliana|eliana@yahoo.com|28|false|0|
+PART:Lucas|lucas@hotmail.com|26|false|0|
+PART:Paula|paula@gmail.com|30|false|0|
+PART:Matias|matias@mail.com|32|false|0|
+RECURSO:Pabellon|Pabellon principal
+RECURSO:Stands|50 stands editoriales
+RECURSO:Sonido|Equipo de conferencias
+RECURSO:Proyector|Pantalla gigante
+RECURSO:Streaming|Transmision en vivo
+EVENT:10|River - Inter|25-06-2025 22:00|Seatle, USA|Partido de fase de grupos entre River e Inter de Milan
+PART:Camilo|camilo@gmail.com|17|true|4|Partido emocionante
+PART:Sol|sol@mail.com|18|true|5|Gran espectáculo
+PART:Franco|franco@yahoo.com|19|true|4|Excelente ambiente
+PART:Julieta|julieta@hotmail.com|18|false|0|
+PART:Ignacio|nacho@gmail.com|17|false|0|
+PART:Victoria|vicky@mail.com|18|false|0|
+PART:Leonel|leonel@yahoo.com|19|false|0|
+PART:Agustina|agus@hotmail.com|17|false|0|
+PART:Emiliano|emi@gmail.com|18|false|0|
+PART:Malena|malena@mail.com|17|false|0|
+RECURSO:Arbitro|4 Arbitros en cancha
+RECURSO:VAR|4 Arbitros en VAR
+RECURSO:Estadio|Estadio de Seatle
+RECURSO:Seguridad|Sguridad en estadio y alrededores
+RECURSO:Pelotas|30 pelotas de futbol
